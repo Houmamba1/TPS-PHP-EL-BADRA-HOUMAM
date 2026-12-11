@@ -1,6 +1,6 @@
 # TPS PHP & MySQL
 
-Travaux Pratiques PHP & MySQL — **Dahmani Sondosse & EL-BADRA Houmam**
+Travaux Pratiques PHP & MySQL — **EL-BADRA Houmam**
 
 ## Branches
 - `tp1` : TP 01 — CRUD (PHP & MySQL / PDO)
